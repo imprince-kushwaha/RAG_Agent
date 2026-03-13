@@ -1,0 +1,77 @@
+What We've Built: A Local RAG System
+We've successfully built a complete Retrieval-Augmented Generation (RAG) system that runs entirely on your local machine.
+This system can ingest documents, store them as vector embeddings, retrieve relevant information based on user queries, 
+and generate intelligent answers - all without any API costs or internet dependency.
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   DOCUMENTS     │    │   VECTOR STORE  │    │      LLM        │
+│   (Text Files)  │───▶│    (ChromaDB)   │───▶│    (Ollama)     │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+         │                      │                      │
+         │                      │                      │
+         ▼                      ▼                      ▼
+   Text Loading           Embeddings              Answer Generation
+   & Splitting            (HuggingFace)           (phi3:mini)
+
+# Vector Database & Embeddings
+pip install langchain-chroma              # ChromaDB vector store
+pip install langchain-huggingface         # HuggingFace embeddings
+pip install sentence-transformers         # All-MiniLM-L6-v2 model
+
+# Document Processing  
+pip install langchain-community           # Document loaders
+pip install langchain-text-splitters      # Text chunking
+
+# LLM Integration
+pip install langchain-ollama              # Ollama for local LLM
+
+# Utilities
+pip install python-dotenv                 # Environment variables
+# Ollama (Local LLM Runner)
+Download from ollama.ai
+ollama pull phi3:mini                     # Small, fast model (2.3GB)
+
+Vector embeddings are numerical representations of data (text, images, etc.) that capture meaning and relationships.
+
+
+
+
+
+
+
+
+User Query
+   │
+   ▼
+Vector Search (Chroma)
+   │
+   ├── Good similarity → Answer
+   │
+   ▼
+Low similarity
+   │
+   ▼
+Google Search (understand meaning)
+   │
+   ▼
+LLM Query Expansion
+   │
+   ▼
+Vector Search Again
+   │
+   ├── Found → Answer
+   │
+   ▼
+Still Not Found
+   │
+   ▼
+Return explanation + "not in documents"
+
+
+Tavily is designed to return actual web content, not just search result links. 
+SerpAPI returns structured search results (titles, URLs, snippets), but not the actual page content . 
+To get the same web context you're currently getting, you'd need to:
+   Call SerpAPI to get search result URLs
+   Make additional HTTP requests to fetch each page
+   Extract and clean the content
+   Handle rate limiting and errors
+   That's 3-4x more code and complexity for the same result.

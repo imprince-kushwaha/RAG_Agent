@@ -1,0 +1,306 @@
+TechCorp Solutions Company Policies - Complete Policy Manual (Revised January 2024)
+
+This comprehensive policy manual outlines the expectations, requirements, and resources available to all TechCorp Solutions employees. These policies are designed to create a productive, safe, and inclusive workplace while protecting company assets and client interests. Please familiarize yourself with these policies and contact Human Resources with any questions.
+
+REMOTE WORK POLICY
+
+Effective Date: January 15, 2024
+Policy Owner: Human Resources Department
+Applies To: All employees (exceptions noted by role)
+
+Policy Statement:
+TechCorp Solutions supports flexible work arrangements that balance business needs with employee work-life balance. This policy establishes guidelines for remote work to ensure productivity, security, and collaboration.
+
+Eligibility:
+Remote work eligibility depends on role requirements, performance, and manager approval:
+
+Fully Remote Roles (eligible for 100% remote):
+- Software Development (certain teams)
+- Customer Support (specific shifts)
+- Sales (field-based positions)
+- Technical Writing
+- Quality Assurance
+- Data Analysis
+
+Hybrid Roles (eligible for up to 3 days remote/week):
+- Most corporate functions
+- Engineering (by team agreement)
+- Project Management
+- Marketing
+- Human Resources
+
+On-site Required Roles (minimal remote work):
+- IT Support (hardware team)
+- Executive Administration
+- Facilities Management
+- Interns (first 3 months)
+- New hires (first 90 days probationary period)
+
+Approval Process:
+1. Discuss with manager and review team coverage needs
+2. Submit remote work request through HR system
+3. Complete remote work agreement form
+4. Ensure home workspace meets requirements
+5. 30-day trial period to assess effectiveness
+6. Annual review of arrangement
+
+Remote Work Requirements:
+
+Technical Requirements:
+- Internet: Minimum 100 Mbps download, 20 Mbps upload (fiber recommended)
+- Backup Internet: 4G/5G hotspot capability for outages
+- Workspace: Dedicated area with door for privacy
+- Ergonomic: Adjustable chair, proper desk height, good lighting
+- Power: Uninterruptible power supply recommended
+- Phone: Reliable cell reception or VoIP capability
+
+Security Requirements:
+- Company VPN always connected during work hours
+- Disk encryption enabled on all devices
+- Screen lock after 5 minutes of inactivity
+- No family members or visitors in workspace during calls
+- Company data never stored on personal devices
+- Printed materials secured or shredded
+- Camera covers on all devices
+
+Availability Requirements:
+- Online and responsive during core hours (10 AM - 3 PM local time)
+- Calendar updated with working hours and breaks
+- Same-day response to emails and messages
+- Attendance at all scheduled meetings (in-person or virtual)
+- Quick availability for urgent issues
+
+Equipment and Reimbursement:
+
+Company Provided:
+- Laptop with necessary specifications
+- Monitor (one additional)
+- Keyboard and mouse
+- Headset with microphone
+- VPN token (if applicable)
+
+Employee Provided (reimbursable up to $500):
+- Desk and chair (must meet ergonomic standards)
+- Lighting and accessories
+- Cable management
+- Surge protectors
+- Whiteboard or bulletin board
+
+Monthly Stipend (for fully remote employees):
+- Internet: $75/month
+- Phone: $50/month
+- Electricity: $25/month
+- Total: $150/month (added to paycheck)
+
+Office Attendance Requirements:
+
+In-Office Days:
+- Team collaboration days (usually Tuesday-Thursday)
+- All-hands meetings (first Monday of month)
+- Client meetings (as scheduled)
+- Training sessions (as required)
+- Performance reviews (quarterly)
+
+Expense Reimbursement for Office Attendance:
+- Parking: Fully covered (up to $20/day)
+- Commuting: Not reimbursed (hybrid roles)
+- Meals: Not covered for regular days
+- Emergency childcare: Up to $100/day when required for office attendance
+
+EXPENSE REIMBURSEMENT POLICY
+
+Effective Date: January 1, 2024
+Policy Owner: Finance Department
+Applies To: All employees incurring business expenses
+
+Policy Statement:
+Employees may incur reasonable expenses while conducting company business. This policy outlines approved expenses, limits, and reimbursement procedures.
+
+General Principles:
+- Expenses must be business-necessary and pre-approved when possible
+- Reasonable judgment expected (company's money treated as your own)
+- Original receipts required for all expenses over $25
+- Expense reports due within 30 days
+- Unapproved expenses not reimbursed
+- Fraudulent claims result in termination and legal action
+
+Travel Expenses:
+
+Air Travel:
+- Domestic (under 4 hours): Economy class only
+- Domestic (over 4 hours): Premium economy allowed
+- International: Business class for flights over 8 hours
+- International (under 8 hours): Premium economy
+- Seat selection: Standard seats only (no extra legroom fees)
+- Baggage: One checked bag reimbursed (if required for business)
+- Flight changes: Only with manager approval (fees reimbursed)
+
+Lodging:
+- Standard hotels: Up to $250/night (domestic)
+- Major cities: Up to $350/night (NYC, SF, Chicago, Boston)
+- International: Local reasonable rates (consult finance guide)
+- Extended stay (5+ nights): Corporate housing options available
+- Sharing rooms: Encouraged for conferences (double occupancy rate)
+- Incidentals: Reasonable room service and mini-bar not reimbursed
+
+Meals and Entertainment:
+- Breakfast: Up to $15 (when traveling before 7 AM)
+- Lunch: Up to $20 (standard), $30 (with client)
+- Dinner: Up to $40 (standard), $60 (with client)
+- Client meals: Pre-approval required for parties over 4
+- Alcohol: Reasonable with meals (not to exceed meal cost)
+- Team meals: Manager approval required, up to $50/person
+- Coffee breaks: Not reimbursed (provided in office)
+
+Ground Transportation:
+- Rental cars: Compact/intermediate only (up to $50/day)
+- Ride sharing: Uber/Lyft business class only (no luxury)
+- Taxis: Receipts required, reasonable tipping expected
+- Personal vehicle: $0.58/mile (standard IRS rate)
+- Parking: Validated or reimbursed (up to $30/day)
+- Tolls: Fully reimbursed with receipts
+
+Technology and Software:
+- Hardware under $500: Manager approval, company asset
+- Hardware over $500: IT approval, tracked asset
+- Software subscriptions: Company account only (no personal accounts)
+- Mobile apps: Free versions preferred, paid only with approval
+- Home office equipment: Up to $500 (as per remote work policy)
+
+Training and Development:
+- Conferences: Pre-approval required, up to $2,000/year
+- Certifications: Approved list only, exam fees covered
+- Courses: Manager approval, up to $3,000/year
+- Books: Educational materials, up to $200/year
+- Professional memberships: Job-related only, up to $500/year
+
+Prohibited Expenses:
+- First-class travel (any flight under 8 hours)
+- Luxury hotels (Ritz-Carlton, Four Seasons, etc.)
+- Personal entertainment (movies, shows, tours)
+- Minibar items (except water and non-alcoholic drinks)
+- Spa services or gym fees (unless hotel provides free)
+- Traffic tickets or parking violations
+- Late payment fees
+- Personal phone calls
+- Gifts over $50 (client or employee)
+- Political contributions
+- Charitable donations (company matches through separate program)
+
+Expense Report Process:
+1. Incur expense (with pre-approval when required)
+2. Obtain itemized receipt
+3. Submit within 30 days through expense system
+4. Attach receipts and document business purpose
+5. Manager approval (within 5 business days)
+6. Finance review (random audits)
+7. Reimbursement (next payroll cycle)
+
+Audit and Compliance:
+- Random audits conducted quarterly
+- Violations result in education, warning, or termination
+- Pattern of issues leads to expense privileges revoked
+- Fraudulent claims pursued legally
+
+DATA SECURITY POLICY
+
+Effective Date: March 1, 2024
+Policy Owner: Information Security Department
+Applies To: All employees, contractors, and vendors
+
+Policy Statement:
+Protecting client data, intellectual property, and company information is everyone's responsibility. This policy establishes minimum security requirements for all personnel.
+
+Access Control:
+- Least privilege principle: Minimum access needed for role
+- Access reviews: Quarterly by managers
+- Termination: Access revoked within 1 hour of notification
+- Transfer: Access adjusted within 24 hours
+- Temporary access: Time-limited for contractors
+- Shared accounts: Prohibited (individual accounts only)
+- Service accounts: Approved by IT, rotated every 90 days
+
+Authentication Requirements:
+- Passwords: Minimum 12 characters, complex
+- MFA: Required for all systems (SMS, app, or hardware token)
+- Biometrics: Optional, not sole authentication method
+- Single sign-on: Preferred where available
+- Remember me: Disabled on shared computers
+- Password managers: Company-provided (1Password)
+
+Device Security:
+- Encryption: Full disk encryption required
+- Antivirus: Company-provided, always updated
+- Firewall: Enabled at OS and network level
+- Updates: Automatic installation within 24 hours
+- Mobile devices: PIN/biometric required
+- Personal devices: Must meet standards for access
+- Lost devices: Report within 1 hour, remote wipe performed
+
+Data Classification and Handling:
+
+Public Data (unrestricted):
+- Marketing materials
+- Job postings
+- Press releases
+- Product brochures
+
+Internal Data (company confidential):
+- Internal communications
+- Project plans
+- Employee directories
+- Policy manuals
+- Handling: Store in approved systems, not on personal devices
+
+Confidential Data (sensitive business):
+- Financial results (pre-release)
+- Strategic plans
+- Customer lists
+- Pricing information
+- Source code
+- Handling: Encrypted storage, access logging, no printing
+
+Restricted Data (highly sensitive):
+- Trade secrets
+- Patent applications
+- M&A discussions
+- Board materials
+- Handling: Air-gapped systems, approved personnel only, no digital copies
+
+Personal Data (PII/PHI):
+- Employee personal information
+- Customer personal information
+- Health information
+- Payment card data
+- Handling: Encrypted at rest and in transit, access limited, retention limits
+
+Data Transmission:
+- Email: Internal encryption, external requires encryption
+- File transfers: Approved secure systems only
+- Cloud storage: Approved providers only (Box, SharePoint)
+- USB drives: Encrypted, approved, tracked
+- Personal email: Never use for company data
+- Public Wi-Fi: VPN always required
+
+Incident Response:
+- Suspected breach: Report immediately to security@techcorp.com
+- Lost device: Report to IT within 1 hour
+- Phishing: Report suspicious emails to phishing@techcorp.com
+- Data spill: Contain and report within 4 hours
+- Investigation: Cooperate fully with security team
+
+Training Requirements:
+- Annual security training: Mandatory for all
+- Phishing simulations: Monthly, must report all suspicious emails
+- Role-based training: Additional for privileged users
+- New hire training: Complete within first week
+- Remediation training: Required after security incidents
+
+Consequences of Non-Compliance:
+- First violation: Training and warning
+- Second violation: Performance improvement plan
+- Third violation: Termination possible
+- Intentional violations: Immediate termination
+- Legal violations: Referred for prosecution
+
+This policy is reviewed quarterly and updated as needed. Questions should be directed to the Information Security team at security@techcorp.com.
